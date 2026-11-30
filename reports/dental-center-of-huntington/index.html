@@ -314,7 +314,7 @@
     <h1>Website Audit for <span class="accent">Dental Center of Huntington</span></h1>
     <p class="hero-subtitle">Prepared for Shelton (Huntington), CT · Nov 2026</p>
     <p class="lede">
-      We reviewed every signal — page-by-page content, Semrush rankings, Local Falcon coverage, schema markup, Google Business Profile configuration, and the manual user experience. The audit surfaced the issues below. <strong>This report explains what's holding the site back, and exactly how we'd fix it.</strong>
+      We reviewed your website page by page, your Google rankings in Semrush, your Google Maps coverage in Local Falcon, your schema markup, your Google Business Profile, and the experience a new patient has on your site. Your reputation is excellent. Your website is the part holding it back.
     </p>
 
     <div class="hero-meta-grid">
@@ -437,7 +437,7 @@
         <span class="flag bad">Weak</span>
       </div>
     </div>
-    <p class="hint">Source: Semrush (US desktop, Oct–Nov 2026). The footprint is shrinking: ranking keywords fell from ~549 in 2023 to ~87 now, and organic traffic sits near 200 visits/mo. The site is quietly decaying — no fresh content, no new service pages.</p>
+    <p class="hint">Source: Semrush (US desktop, Nov 2026). Your site ranked for about 549 keywords in 2023 and about 87 today. It still gets around 200 visits a month, but 85% of that comes from one search, people typing "dental center of huntington." In other words, almost everyone who finds you on Google already knew your name. New patients searching for a dentist, implants, Invisalign, or emergency care in Shelton are not finding you.</p>
   </div>
 </section>
 
@@ -446,16 +446,16 @@
   <div class="wrap">
     <span class="section-eyebrow"><span class="dot"></span>Semrush</span>
     <h2>Authority &amp; <span class="accent">Backlinks</span></h2>
-    <p class="section-intro">The link profile that drives — or drags down — domain authority.</p>
+    <p class="section-intro">The link profile that drives, or drags down, domain authority.</p>
     <div class="dials">
       <div class="dial">
-        <svg viewBox="0 0 130 130" data-value="5991" data-max="6000" data-color="var(--warn)" data-suffix="">
+        <svg viewBox="0 0 130 130" data-value="17" data-max="50" data-color="var(--warn)" data-suffix="">
           <circle class="track" cx="65" cy="65" r="52"/>
           <circle class="arc" cx="65" cy="65" r="52"/>
           <text class="val" x="65" y="72" text-anchor="middle"></text>
         </svg>
-        <div class="name">Total Backlinks</div>
-        <div class="note">5,991 links · 3,834 domains</div>
+        <div class="name">Quality Linking Sites</div>
+        <div class="note">sites with real authority</div>
       </div>
       <div class="dial">
         <svg viewBox="0 0 130 130" data-value="8" data-max="100" data-color="var(--bad)" data-suffix="">
@@ -464,20 +464,20 @@
           <text class="val" x="65" y="72" text-anchor="middle"></text>
         </svg>
         <div class="name">Authority Score</div>
-        <div class="note">very low for the volume</div>
+        <div class="note">low for a 4.9★ practice</div>
         <span class="flag bad">Cleanup needed</span>
       </div>
       <div class="dial">
-        <svg viewBox="0 0 130 130" data-value="95" data-max="100" data-color="var(--bad)" data-suffix="%">
+        <svg viewBox="0 0 130 130" data-value="3460" data-max="3835" data-color="var(--bad)" data-suffix="" data-display="~3,460">
           <circle class="track" cx="65" cy="65" r="52"/>
           <circle class="arc" cx="65" cy="65" r="52"/>
           <text class="val" x="65" y="72" text-anchor="middle"></text>
         </svg>
-        <div class="name">Toxic / Spam %</div>
-        <div class="note">~95% of domains at AS ≤ 2</div>
+        <div class="name">Spam Links</div>
+        <div class="note">low-quality bot links</div>
       </div>
     </div>
-    <p class="hint">Source: Semrush Backlink Analytics (Nov 2026). 5,991 links from 3,834 domains, yet Authority Score is only 8 — because ~95% of referring domains sit at Authority Score 2 or below. A textbook toxic profile that needs a disavow &amp; cleanup before rankings can climb.</p>
+    <p class="hint">Source: Semrush Backlink Analytics (Nov 2026). Semrush counts 3,835 sites linking to you, but about 3,460 of them are automated spam links that appeared in October and November 2026. Most dental sites picked these up at the same time, so they are not your main problem. The real issue is that only 17 sites with genuine authority link to you. Quality links from local and dental publications are what move rankings, and that is the gap we would close.</p>
   </div>
 </section>
 
@@ -776,7 +776,7 @@
     arc.setAttribute("transform","rotate(-90 65 65)");
     const t=svg.querySelector(".val");
     const num = v>=1000 ? (v/1000).toFixed(1).replace(/\.0$/,"")+"k" : v;
-    t.textContent=num+(svg.dataset.suffix||"");
+    t.textContent=(svg.dataset.display!==undefined)?svg.dataset.display:num+(svg.dataset.suffix||"");
   }
   document.querySelectorAll(".dial svg").forEach(svg=>{
     paint(svg);
