@@ -28,8 +28,8 @@ Compare **positionally**, not "the value appears somewhere in the file":
 - Keyword table: 4 columns, no Searches/mo, no "Declining" anywhere, sorted best-first, nothing
   present that dropped 1.0+, nothing present with no position, New rows show Change "New" and a
   status set by end position, pill colours match the bands.
-- The intro states "X of the Y keywords we track", X equals the rendered row count and Y equals
-  `semrush.tracked_total`.
+- No count of tracked keywords anywhere ("X of the Y keywords" is a FAIL). Positions are monthly
+  averages; each prior value equals the published prior report where the keyword appears there.
 - Footprint block present for EVERY client: three Search Console cards with MoM change.
 - **Exactly one** map card and **exactly one** `renderMap(...)` call. Point count matches the grid
   size squared; the count of non-zero ranks equals the packet's `found_in`; the scan date shown is

@@ -65,7 +65,8 @@ You never write report HTML and never touch `clients/<slug>/*.html`.
   `_errors` so the client gets added to Appendix A.
 - Emit `semrush.keywords_all`: every tracked keyword with `phrase`, `position_start`,
   `position_end`, `change` (start − end; positive = improved), `is_new` (no start position).
-- Emit `semrush.tracked_total` — the Y in "X of the Y keywords we track".
+- Emit `semrush.tracked_total` (internal only — never printed on the page). Emit each keyword's monthly
+  `mean_position` for the report month AND the prior month (spec §4 POSITION BASIS).
 - **Do NOT emit a status of "Declining".** It does not exist in v6. Statuses are only
   Improving / Stable / Building, defined in spec §4.
 - **Do NOT collect search volume for the table.** There is no Searches/mo column in v6.

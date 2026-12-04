@@ -402,6 +402,25 @@ Search Console blends all devices and, even filtered to usa, all US locations, s
 strictly comparable to a desktop/city Semrush campaign, and it breaks comparability with
 prior months sourced from Semrush. Label the column "Avg. Position" rather than "Position".
 
+### POSITION BASIS — MONTHLY AVERAGE VS THE PUBLISHED PRIOR REPORT (Renato, 2026-12-04)
+
+This overrides every "position at month end", "start vs end" and "as of the last day" wording in
+this section and in §4a.
+
+- **Position** = the keyword's MONTHLY AVERAGE for the report month: the mean of every day that
+  has a position (1–100) in the client's Semrush city campaign. Days reading `"-"` or a value above
+  100 are not positions and are left out of the mean. On the Search Console fallback, Position is
+  the Search Console monthly average for the month.
+- **Prior value** = the position PRINTED for that keyword in the client's PUBLISHED prior-month
+  report (curl the live page). Only when the keyword is not in that page, use the prior month's
+  monthly average from the same source (Semrush, or Search Console on the fallback).
+- **Change** = prior value − this month's average (positive = improved).
+- **Whole numbers, rounded half up**, for Position and Change.
+- **New** = the keyword is not in the prior report AND did not rank at all in the prior month.
+- Drop rows that fell 1.0 or more (on the averages) or have no position. Name only material
+  losses in the prose, judged on the monthly averages — never on a single day.
+- Source line, exactly: "Positions are the <Month> average compared with the <Prior month> average."
+
 ### THE TABLE — EXACTLY FOUR COLUMNS
 
 ```
@@ -428,11 +447,12 @@ not leave the cell blank.
 - Change = "New"
 - Status = by its END position: top 20 -> Improving; outside the top 20 -> Building
 
-### SAY HOW MANY OF HOW MANY
+### NEVER STATE HOW MANY KEYWORDS ARE TRACKED (Renato, 2026-12-04 — replaces the old "X of Y" rule)
 
-The section intro MUST state the count both ways: "X of the Y keywords we track". The table
-shows X rows; the campaign tracks Y. Never write a sentence that implies the table holds all
-tracked keywords when rows have been removed.
+Do NOT write "X of the Y keywords we track", or any other count of tracked keywords, anywhere on
+the page. Start the section intro with:
+"Keywords where <practice> holds or gained ground in <city>, sorted by best average position for <Month>."
+Never write a sentence that implies the table holds every tracked keyword.
 
 ### STATUS AND COLOUR (no overlap)
 
@@ -453,7 +473,7 @@ measures the long tail a 14-keyword campaign cannot see.
 
 ---
 
-## 4a. A KNOWN WEAKNESS OF THIS SPEC — month-end snapshots
+## 4a. A KNOWN WEAKNESS OF THIS SPEC — month-end snapshots (RESOLVED 2026-12-04: §4 now uses monthly averages; kept for history)
 
 §4 reads each keyword's position at a single instant: the last day of the month. Several October
 2026 campaigns showed daily series that swing 20–70 places between consecutive days (Valencia's
@@ -529,8 +549,9 @@ If the number does not cover the full report month, it is the wrong number.
 - [ ] Traffic to Each Page uses `page_path`, drops "(not set)", shows top 10
 - [ ] Semrush daily-count validation run before any Semrush figure is published
 - [ ] Keyword table has 4 columns, no Searches/mo, nothing that dropped 1.0+
-- [ ] New keywords show Change "New" and Status by end position
-- [ ] Keyword intro states "X of the Y keywords we track"
+- [ ] Positions are monthly averages vs the published prior report (§4 POSITION BASIS), whole numbers
+- [ ] New keywords show Change "New" and Status by their monthly average
+- [ ] No count of tracked keywords anywhere ("X of the Y keywords" is banned); intro starts "Keywords where <practice> holds or gained ground in <city>..."
 - [ ] Exactly 1 map card and 1 `renderMap(...)` call; 121 points for an 11x11 grid; non-zero rank count equals found_in
 - [ ] GBP trend is 6 rows, and search + maps split sums to the total every month
 - [ ] Channel-mix counts sum to the stated session total, percentages near 100

@@ -37,8 +37,9 @@ Curate the rows per spec §4, from `semrush.keywords_all`:
 - Status: Improving = up >= 1.0 AND inside top 20, or New and in top 20. Stable = inside top 20
   and moved < 1.0 either way. Building = outside top 20.
 - Pill colour: good #1–3 · warn #4–10 · bad #11+.
-- **The intro MUST say "X of the Y keywords we track"** — X = rows shown, Y =
-  `semrush.tracked_total`. Never imply the table holds everything tracked.
+- **Never state how many keywords are tracked** (no "X of the Y keywords"). Start the intro with
+  "Keywords where <practice> holds or gained ground in <city>, sorted by best average position for <Month>."
+  Positions are monthly averages vs the published prior report — see spec §4 POSITION BASIS.
 - Name material losses in the intro prose. Curating the table is the standing instruction;
   hiding a bad month is not.
 - If `semrush.validation.verdict` is `unreliable`, the packet will carry a Search Console
@@ -122,7 +123,7 @@ a number in the report.
 
 ## Self-check before you finish
 Run the full spec §8 checklist. At minimum: zero `contenteditable`; zero `[placeholders]`; HTML
-tags balanced; keyword table has 4 columns and nothing that dropped 1.0+; intro states X of Y;
+tags balanced; keyword table has 4 columns and nothing that dropped 1.0+; no tracked-keyword count anywhere; positions are monthly averages;
 exactly one `renderMap(...)` with the right point count and non-zero count == `found_in`; GBP
 trend is 6 rows and the split sums every row; channel counts sum to the total; Backlinks card and
 its sheet button present; no card spans two columns; no stale month name anywhere.
