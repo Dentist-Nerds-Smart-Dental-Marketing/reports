@@ -745,13 +745,13 @@
       "website": "https://www.dentistofredlands.com",
       "active": true,
       "ids": {
-        "falcon_place_id": null,
-        "ga4_property": null,
-        "gbp_location": null,
-        "gsc_site": null,
+        "falcon_place_id": "ChIJIXCW_Ayq3IARG0LNtI_6FdQ",
+        "ga4_property": "556578157",
+        "gbp_location": "locations/16773271494079343997",
+        "gsc_site": "sc-domain:dentistofredlands.com",
         "oneup_account": null,
         "semrush_project": "31413262",
-        "semrush_campaign": null
+        "semrush_campaign": "31413262_5561801"
       }
     },
     {
@@ -762,13 +762,13 @@
       "website": "https://www.tammytrandds.com",
       "active": true,
       "ids": {
-        "falcon_place_id": null,
-        "ga4_property": null,
-        "gbp_location": null,
-        "gsc_site": null,
+        "falcon_place_id": "ChIJTZSLzxAz3YARziSyv2ygIA4",
+        "ga4_property": "555625008",
+        "gbp_location": "locations/15864414112557400026",
+        "gsc_site": "sc-domain:tammytrandds.com",
         "oneup_account": null,
         "semrush_project": "31365435",
-        "semrush_campaign": null
+        "semrush_campaign": "31365435_5540375"
       }
     }
   ]
