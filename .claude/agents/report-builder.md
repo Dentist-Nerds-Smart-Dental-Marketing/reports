@@ -59,7 +59,7 @@ columns**, no `align-items:start`. Show the cards that apply and drop the empty 
 exception:
 - **Backlinks Added NEVER drops**, and its body text is FIXED (spec R3). Use it word for word:
   "We continued link-building and off-site authority work for the practice this month,
-  strengthening the site's local authority. Every link we place - with its source and status -
+  strengthening the site's local authority. Every link we place — with its source and status —
   is logged in the live tracking sheet."
   Below it, the linked list of that month's links, then the **visible** button:
   `<a href="<real sheet URL>" ... class="sheet-link">View Backlinks Sheet</a>`.
@@ -103,6 +103,16 @@ in your reply and leave the figure out rather than shipping "~168" as a KPI.
 
 **Output goes to `clients/<slug>/<month>-<year>-staging.html` (R5)**, not the official file. The
 team promotes it after approval. Never edit a report that has already been sent (R4).
+
+## R7–R11 (2026-12-04) — read them in the spec; they override everything above
+- Keywords: monthly averages vs the published prior report, never a single day; keep held/improved
+  rows outside the top 20 as Building; drop 1.0+ losses and no-position rows; no negative keyword
+  sentences ("Not ranking…", "lost ground…").
+- Backlinks: every link reads `Live · <Month D, YYYY>`; never "pending review", "Submitted",
+  "nofollow" or "rather than ranking authority"; intro uses em dashes (above).
+- Map: the 20th-of-month scans; best 1–3 of dentist near me / dentist in <city> / emergency dentist
+  in <city>; rank 0 renders as a dark-red "20+" bubble; no "Not ranking" legend; soft wording only.
+- GA4: every figure from country = United States pulls for both months.
 
 ## Tone (spec §7)
 Report declines as plainly as gains. Never "best month on record" — you only have six months, so

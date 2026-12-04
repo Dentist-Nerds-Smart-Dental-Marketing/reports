@@ -42,6 +42,13 @@ Compare **positionally**, not "the value appears somewhere in the file":
 - Every GA4 figure traces to a US-filtered pull and every GSC figure to a `country=usa` pull, per
   the packet's provenance notes.
 
+## R7–R11 (2026-12-04) — automatic FAIL on any of these in rendered text
+"top 100", "Not ranking", "pending review", "Submitted <date>", "nofollow" (outside the robots
+meta tag), "rather than ranking authority", any single-day position basis ("as of the 30th",
+"December 4"), any keyword row that dropped vs the prior month, a grey X map point or "Not ranking"
+legend, the Backlinks intro not matching R9 exactly (em dashes), and any GA4 figure that does not
+trace to a country = United States pull for both months.
+
 ## Cards
 - Backlinks card present on **every** report. Its absence is an automatic FAIL.
 - Its body text must match spec R3 **word for word**. Any deviation is a FAIL.

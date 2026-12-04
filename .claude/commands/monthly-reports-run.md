@@ -20,6 +20,13 @@ Everything under `.cache/` is gitignored and never published.
 > `<month>-<year>-staging.html` and promote only on approval (R5); and curl every live page
 > before reporting done (R6).
 
+> **ALSO READ R7–R11 (added 2026-12-04).** Keywords = monthly averages vs the published prior
+> report, never a single day; keep held/improved rows outside the top 20 as Building; drop 1.0+
+> losses; no negative keyword sentences (R7, R8). Backlinks show only `Live · <date>` and the R9
+> em-dash intro — never "pending review" or nofollow notes (R9). Maps: the 20th-of-month scans, best
+> 1–3 of dentist near me / dentist in <city> / emergency dentist in <city>, "20+" dark-red bubbles,
+> no "Not ranking" legend, soft wording (R10). GA4 = United States only, re-pulled for both months (R11).
+
 ## 0. Pre-flight — do these before spending any agent time
 - **Local Falcon credits.** Call `viewLocalFalconAccountInformation`. An 11×11 grid costs 121
   credits and a 15×15 costs 225. If the balance cannot cover the clients that need a fresh scan,

@@ -768,8 +768,10 @@ Intro prose describes the numbers plainly. No lag explanations, no restatement n
 - Body text is always exactly, word for word:
 
   > We continued link-building and off-site authority work for the practice this month,
-  > strengthening the site's local authority. Every link we place - with its source and status -
+  > strengthening the site's local authority. Every link we place — with its source and status —
   > is logged in the live tracking sheet.
+  >
+  > (Em dashes U+2014 since 2026-12-04 — see R9.)
 
 - Below it: the linked list of links dated inside the report month, from the client's backlink
   sheet only; then the visible button:
@@ -806,3 +808,49 @@ Build to `clients/<slug>/<month>-<year>-staging.html` **first.** Replace the off
 
 List any page that fails. Do not report the run as done until this check has been run and
 passed, or the failures named.
+
+---
+
+# PERMANENT RULES R7–R11 — ADDED 2026-12-04 (Amin / Renato)
+
+These add to R1–R6 and OVERRIDE anything earlier in this file that conflicts, including §3
+(Backlinks), §4 and §5 (one map only). They apply to every client, every month.
+
+## R7. KEYWORD RANKINGS
+- Position = the report month's 1st–last-day monthly average vs the prior month's 1st–last-day
+  monthly average (§4 POSITION BASIS). The prior value is the position printed in the published
+  prior-month report where the keyword appears there. **Never a single day** (no "as of the 30th",
+  no "today", no build-date snapshot).
+- Keep keywords outside the top 20 as **Building** when they held or improved — newer clients need
+  them as their baseline.
+- Remove every keyword that dropped 1.0 position or more vs the prior month, including any that fell
+  out of the top 20. Remove keywords with no position in the report month.
+- Never state how many keywords are tracked.
+
+## R8. NO NEGATIVE KEYWORD SENTENCES
+- No "Not ranking in the top 100 …" sentence, and no sentence anywhere about keywords dropping out,
+  losing ground or not ranking. The intro names gains and new entries only.
+
+## R9. BACKLINKS CARD (overrides §3 "pending review" and nofollow labels, and R3's hyphens)
+- Never show "pending review", "Submitted <date>", "nofollow", or "builds visibility and referral
+  traffic rather than ranking authority".
+- Each link shows only its source name (linked) and its date from the tracking sheet, as
+  `Live · <Month D, YYYY>`. No status word other than "Live".
+- The card intro is EXACTLY (em dashes U+2014 around "with its source and status"):
+  We continued link-building and off-site authority work for the practice this month, strengthening the site's local authority. Every link we place — with its source and status — is logged in the live tracking sheet.
+- Keep the visible "View Backlinks Sheet" button.
+
+## R10. LOCAL MAP (overrides §5 "one grid only")
+- Use the scans dated the 20th of the report month only. Check "dentist near me",
+  "dentist in <city>" and "emergency dentist in <city>" (plus the client's specialist keyword where
+  Appendix A names one) and publish the best 1–3: order by SoLV, then points ranked, then ARP; publish
+  those ranking on at least half the grid, up to 3; always at least the single best.
+- Never draw grey X points: a point where the practice does not rank is a dark-red "20+" bubble.
+  No "Not ranking" legend item.
+- Weak maps keep the section, with soft wording such as "map coverage for broad dentist terms is
+  still developing". No negative wording, no "slipped/fell/dropped" comparisons.
+
+## R11. GA4 = UNITED STATES ONLY
+- Every GA4 number (Website Traffic hero, Where Traffic Comes From, Traffic to Each Page) comes from
+  a pull filtered country = United States, for BOTH the report month and the prior month. Re-pull —
+  never relabel. Report notable channel swings (e.g. Direct) to the team internally, never on the page.

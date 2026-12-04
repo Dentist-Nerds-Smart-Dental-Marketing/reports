@@ -736,6 +736,40 @@
       },
       "contact_greeting": "Dr. Sanaz",
       "contact_doctors": "Dr. Sanaz"
+    },
+    {
+      "slug": "dentist-of-redlands",
+      "name": "Dentist of Redlands",
+      "city": "Redlands",
+      "state": "CA",
+      "website": "https://www.dentistofredlands.com",
+      "active": true,
+      "ids": {
+        "falcon_place_id": null,
+        "ga4_property": null,
+        "gbp_location": null,
+        "gsc_site": null,
+        "oneup_account": null,
+        "semrush_project": "31413262",
+        "semrush_campaign": null
+      }
+    },
+    {
+      "slug": "tammy-tran-dds",
+      "name": "Tammy N. Tran, DDS",
+      "city": "Long Beach",
+      "state": "CA",
+      "website": "https://www.tammytrandds.com",
+      "active": true,
+      "ids": {
+        "falcon_place_id": null,
+        "ga4_property": null,
+        "gbp_location": null,
+        "gsc_site": null,
+        "oneup_account": null,
+        "semrush_project": "31365435",
+        "semrush_campaign": null
+      }
     }
   ]
 }
