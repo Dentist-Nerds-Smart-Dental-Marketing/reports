@@ -86,3 +86,7 @@ data was incomplete and why, sourced from the packets' `_errors`.
 
 End with the single line `RUN VERDICT: PASS` or `RUN VERDICT: FAIL (<n> clients)`.
 Do not soften a FAIL, and do not claim a check you did not run.
+
+
+## Checks added 2026-12-08
+For each page: exactly one leaflet.js `<script src>` and no nested `<script>`. The page renders with a Leaflet stub with zero errors and grid_size² points. Where present, ChatGPT Visibility sits directly after Keyword Rankings with no zero tiles. Live pages equal staging minus the robots line. Clients added this month have a client page and a hub card (R12–R17).

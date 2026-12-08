@@ -27,6 +27,14 @@ Everything under `.cache/` is gitignored and never published.
 > 1–3 of dentist near me / dentist in <city> / emergency dentist in <city>, "20+" dark-red bubbles,
 > no "Not ranking" legend, soft wording (R10). GA4 = United States only, re-pulled for both months (R11).
 
+> **ALSO READ R12–R17 (added 2026-12-08).** ChatGPT Visibility section from the team's table, placed
+> directly after Keyword Rankings, with zero tiles hidden (R12). The Maps/Search/AI Overview live-check
+> keyword format is used only with team-supplied results (R13). New-client first reports: find the ids,
+> register them in clients.json, omit sections with no data, and create a client page and hub card (R14).
+> One map per listing (R15). Exactly one leaflet.js tag per map page, plus the stub render test (R16).
+> Promote by copying staging without its robots line, check each live page byte for byte, apply
+> post-publish edits to staging first and to live only when asked, and post all links to Slack (R17).
+
 ## 0. Pre-flight — do these before spending any agent time
 - **Local Falcon credits.** Call `viewLocalFalconAccountInformation`. An 11×11 grid costs 121
   credits and a 15×15 costs 225. If the balance cannot cover the clients that need a fresh scan,

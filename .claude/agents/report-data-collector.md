@@ -144,3 +144,7 @@ nulled, and the Semrush validation verdict. Schema:
   "blogs": [], "treatment_pages": [], "technical_seo": null,
   "_cost_notes": [], "_errors": [] }
 ```
+
+
+## Notes added 2026-12-08
+For new clients, find ids via Semrush `list_projects`/`campaigns`, Local Falcon `listAllLocalFalconLocations` and Windsor `get_connectors`; use the Windsor GBP id. The backlink tabs may sit inside "<Practice> - SEO Position Tracking". If the site is blocked, report the blog as null and ask the team for the post list (R14).

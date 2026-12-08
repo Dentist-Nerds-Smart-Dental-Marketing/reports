@@ -854,3 +854,128 @@ These add to R1–R6 and OVERRIDE anything earlier in this file that conflicts, 
 - Every GA4 number (Website Traffic hero, Where Traffic Comes From, Traffic to Each Page) comes from
   a pull filtered country = United States, for BOTH the report month and the prior month. Re-pull —
   never relabel. Report notable channel swings (e.g. Direct) to the team internally, never on the page.
+
+---
+
+# PERMANENT RULES R12–R17 — ADDED 2026-12-08 (Amin)
+
+These record the decisions made during the November 2026 run. They add to R1–R11 and override
+anything earlier in this file that conflicts.
+
+## R12. CHATGPT VISIBILITY SECTION
+- **Data:** the team supplies a table each month, sourced from ChatGPT Business profile insights. Its
+  columns are Mentions, Profile views, Site clicks, Calls and Directions. Never research or estimate
+  these numbers. Profile views are not shown on the page.
+- **Who gets it:** only clients in that table. If a client is missing, the page has no ChatGPT section,
+  with no placeholder. If one table row covers two practices (e.g. "Muse / Lava"), show it on the first
+  client only and ask the team about the second.
+- **Placement:** a `<section>` directly AFTER the Keyword Rankings section. Re-alternate the
+  `section` / `section.alt` backgrounds from there to the end of the page, so no two neighbouring
+  sections share a background.
+- **Markup:**
+  - Eyebrow: `AI Search · ChatGPT`.
+  - Heading: `ChatGPT <span class="accent">Visibility</span>`.
+  - Intro (exact): "How often ChatGPT recommended [Practice Name] to people asking about dental care
+    in November, and what they did next." Use the report month.
+  - Tiles: stat-cards in this order. Times mentioned in ChatGPT | Website clicks | Calls | Directions.
+  - Grid class follows the tile count: 1–2 tiles `stat-grid`, 3 tiles `stat-grid cols-3`, 4 tiles
+    `stat-grid cols-4`.
+  - Source line (`p.hint`, exact): "Source: ChatGPT Business profile insights, November 1-30, 2026."
+    Use the report month.
+- **Tiles:** hide any tile that is 0. Always show Times mentioned. Whole numbers only. No em dashes and
+  no negative wording in this section.
+- **More than one listing:** one row of tiles per listing, each with a `p.block-label` naming the listing.
+  Examples: Rod Gleave = "Emergency Dental Care" and "Rod Gleave DMD (SLC Smiles)". Pennsylvania
+  Perio & Implants = "York" and "Hanover".
+
+## R13. LIVE-CHECK KEYWORD FORMAT (Maps / Search / AI Overview)
+Used ONLY when the team supplies verified live-check results for a client. Used so far for All Smiles,
+Exceptional and Foothill Ranch. Use the supplied values exactly. Never re-research them or invent
+positions.
+- **Heading and eyebrow:** keep the heading "Keyword Rankings". Eyebrow:
+  `Google Maps, Search &amp; AI Overview · <City>, <ST>`.
+- **Intro, paragraphs and source line:** as the team writes them. Its typical wording is "A current look
+  at how patients can find <Practice> on Google Maps and Google Search, alongside its visibility in
+  Google's AI Overview. These positions were checked on <date>."
+- **Columns:** default is `Search Phrase | Current Result | Source | Status`. Exceptional uses
+  `Search Phrase | October | November | Found On | Change | Status`, because the team chose it there.
+- **Source per row:**
+  - Every row has its own visible Source cell naming Google Maps, Google Maps (Semrush), Google Search
+    and/or AI Overview. Never write just "Google".
+  - When a row has several sources, put each result and each source on its own line in the cell
+    (`display:block`, 13px, weight 600), e.g. "Maps #2" / "Search #3" / "Mentioned in AI Overview"
+    and "Google Maps (Semrush)" / "+ Google Search" / "+ AI Overview".
+- **Status:** based on the numeric Maps/Search position only. Top 3 = `status stable`, Top 10 and Top 20
+  = `status improving`, Building = `status building`. Use a team-supplied status where one is given
+  (e.g. "Varies by map view").
+- **Rank badges:** #1–#3 are `rk good`; #4 and worse are `rk warn`. Use red `rk bad` only where the
+  team asks for it.
+- **AI Overview:** never label an AI Overview mention as an organic #1.
+- **Comparisons:** no month-over-month comparison columns, arrows or gains, unless the team supplies
+  them, as for Exceptional.
+- **Wording:** no ChatGPT claims, unless supplied. No keyword count.
+- **Source line:** must say these are current snapshots, not monthly averages.
+- **Order:** when asked, the team's top row goes first (e.g. All Smiles "dentist in encinitas").
+- **Rest of the section:** keep the nested Search Console footprint block untouched. Change only the
+  eyebrow, intro, table, extra paragraph and source line.
+
+## R14. NEW CLIENTS — FIRST REPORT
+- **Identify the client's ids:**
+  - Semrush: report `list_projects`, then `campaigns` with `{project_id}`. Use the root-domain
+    campaign; mask `*.<domain>/*`.
+  - Local Falcon: `listAllLocalFalconLocations` with a name query gives the place_id.
+  - Windsor: `get_connectors` gives the GA4 property, GBP `locations/...` and the Search Console domain.
+    Use Windsor's GBP id, even when Local Falcon shows a different one.
+- **Register:** add the client to `clients/clients.json` (`active: true`) before collecting.
+- **Framing:** the What We've Done intro says "This is the first monthly report for the practice; it
+  sets the starting point we will measure progress against." Positive, with no apologies or
+  missing-data notes.
+- **Keywords:**
+  - If the campaign has report-month days, use Position = the average of those days and Change =
+    "New". Do not say on the page that the window was short.
+  - If it has no report-month data, title the table "Starting Positions", using the average of the
+    first tracked week, and state that week in the source line.
+- **Missing data:** any section with no report-month data (GA4, Search Console, backlinks, blog) is
+  left out entirely, with no placeholder. Show no "vs <prior month>" sub-line where the prior month
+  is null.
+- **Map:** use the best scan in the report month. If none exists, use the onboarding scan and state its
+  real date.
+- **Backlinks:** the sheet may be titled "<Practice> - SEO Position Tracking"; the backlink tabs are
+  inside it. Use the November-dated rows only.
+- **Blog:** if the site cannot be fetched, ask the team for the post titles, links and dates.
+- **Publish:**
+  - Create `clients/<slug>/index.html` from an existing client's index, with the practice name and
+    only the new month's card.
+  - Add a hub card at the top of the grid in `clients/index.html`, with the tag
+    "1 report · Latest: <Month YYYY>".
+
+## R15. ONE MAP PER LISTING
+- Pick one scan per Google listing. Choose the best report-month scan by SoLV, then points ranked, then
+  ARP.
+- Prefer the 20th-of-month scans (R10). If none exists, use the latest in-month scan and state its date.
+- Practices with two listings (Exceptional) get one map per listing.
+
+## R16. BUILDER QA — MAP SCRIPT AND RENDER CHECK
+- **Script tags:** a page with a map needs exactly one
+  `<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">` tag. It goes immediately before the
+  inline map script, with no nested or duplicated `<script>` tags. Both mistakes happened in the
+  November run and left the map blank.
+- **Render test:** render each new or changed page with a Leaflet stub. Expect zero page errors and
+  grid_size² points plus the office pin. Every unranked point must be a dark-red "20+" bubble.
+- **Copy:** run the no-em-dash check on every block the team asks for without em dashes.
+
+## R17. PUBLISH, POST-PUBLISH EDITS AND NOTIFY
+- **Promotion:** when the team says "make live", promote every approved staging page. The live
+  `<month>-<year>.html` is the staging file with the robots meta line removed and nothing else changed.
+- **Client pages:** add the month card on the client's `index.html`, above the previous month.
+- **Live check:** fetch each live page and confirm it is byte-identical to the committed file, then
+  check that the client page lists the new month.
+- **Edits after publishing:**
+  - By default, edit staging only.
+  - When the team says the report is being sent, or asks for the client-facing page: change staging
+    first, verify it, then copy the identical block to the live page. Live then still equals staging
+    minus the robots line.
+  - When the team says "staging only", leave live alone, and tell them the two now differ.
+- **Notify:** post the full list of client-facing links (`/clients/<slug>/november-2026`, lowercase
+  path) to the reports Slack channel, tagging Norah and Renato. Put new clients first, then everyone
+  alphabetically. Note what is still pending. Never message a client.

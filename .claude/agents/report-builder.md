@@ -140,3 +140,7 @@ its sheet button present; no card spans two columns; no stale month name anywher
 
 Reply with: file written, index card added, rows shown vs tracked, cards shown and dropped, any
 section nulled and why, and anything the reviewer should check.
+
+
+## Rules added 2026-12-08
+Apply spec R12–R17: ChatGPT section after Keyword Rankings when the packet or brief has ChatGPT numbers (R12); the live-check keyword format only when supplied (R13); first-report handling for new clients (R14); one map per listing (R15). Before replying, confirm the page has exactly one leaflet.js tag directly before the map script, with no nested `<script>` (R16).
