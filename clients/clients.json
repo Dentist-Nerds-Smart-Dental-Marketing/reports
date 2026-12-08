@@ -770,6 +770,57 @@
         "semrush_project": "31365435",
         "semrush_campaign": "31365435_5540375"
       }
+    },
+    {
+      "slug": "dental-spa-of-orange",
+      "name": "Dental Spa of Orange",
+      "city": "Orange",
+      "state": "CA",
+      "website": "https://www.dentalspaorange.com",
+      "active": true,
+      "ids": {
+        "falcon_place_id": "ChIJU6TqwDPX3IAR6--IU1__l8k",
+        "ga4_property": "562725921",
+        "gbp_location": "locations/11885338494192840082",
+        "gsc_site": "sc-domain:dentalspaorange.com",
+        "oneup_account": null,
+        "semrush_project": "31882055",
+        "semrush_campaign": "31882055_5804385"
+      }
+    },
+    {
+      "slug": "ortega-dental-care",
+      "name": "Ortega Dental Care",
+      "city": "San Juan Capistrano",
+      "state": "CA",
+      "website": "https://www.ortegadentalcare.com",
+      "active": true,
+      "ids": {
+        "falcon_place_id": "ChIJnXj97_rx3IARwYRVe6ApMb4",
+        "ga4_property": "566734059",
+        "gbp_location": "locations/17273895164250906831",
+        "gsc_site": "sc-domain:ortegadentalcare.com",
+        "oneup_account": null,
+        "semrush_project": "32224220",
+        "semrush_campaign": "32224220_5919391"
+      }
+    },
+    {
+      "slug": "independence-family-dentistry",
+      "name": "Independence Family Dentistry",
+      "city": "Independence",
+      "state": "KY",
+      "website": "https://www.independencefamilydentistry.com",
+      "active": true,
+      "ids": {
+        "falcon_place_id": "ChIJCwINYcq-QYgR4lwTIqZEPdA",
+        "ga4_property": "565542547",
+        "gbp_location": "locations/15907511717266955945",
+        "gsc_site": "sc-domain:independencefamilydentistry.com",
+        "oneup_account": null,
+        "semrush_project": "32113991",
+        "semrush_campaign": "32113991_5869337"
+      }
     }
   ]
 }
